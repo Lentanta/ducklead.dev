@@ -1,16 +1,15 @@
 ---
 import BaseLayout from './BaseLayout.astro';
-import MainContentLayout from 'src/layouts/MainContenLayout.astro';
-const { title } = Astro.props.frontmatter;
+import MainContentLayout from './MainContenLayout.astro';
+const { createdAt } = Astro.props.frontmatter;
 ---
 
 <BaseLayout>
   <MainContentLayout>
-    <div class="my-3 text-light">
-    <article>
-      <h1 class="text-center">{title}</h1>
-      <slot>
+    <a href="/posts" class="btn btn-ghost btn-sm mb-6">← All posts</a>
+    <article class="prose max-w-none">
+      <p class="mt-0 text-sm opacity-70">{createdAt}</p>
+      <slot />
     </article>
-    </div>
   </MainContentLayout>
 </BaseLayout>

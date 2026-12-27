@@ -1,16 +1,25 @@
 [
   {
-    "name": "Metamo RE:BORN",
-    "versionNo": "0.9",
+    "versionNo": "0.9.1",
     "changes": [
-      "Update color palette to Paperback 2",
-      "Remove Tailwind prose for posts",
-      "Minimize the website UI",
-      "Prepare for v1.0"
+      "Removed the custom Paperback 2 color palette",
+      "Added daisyUI for styling and themes",
+      "Added a theme picker built with Preact",
+      "Restyled the header, footer and pages",
+      "Brought back Tailwind Typography for posts",
+      "Removed unused code and assets",
+      "Removed version names for minor releases (only major releases will be named)"
     ]
   },
   {
-    "name": "Vampire",
+    "versionNo": "0.9",
+    "changes": [
+      "Updated color palette to Paperback 2",
+      "Removed Tailwind prose for posts",
+      "Minimized the website UI"
+    ]
+  },
+  {
     "versionNo": "0.5",
     "changes": [
       "Updated layout from 2 to 1 column, removed some sections",
@@ -19,7 +28,6 @@
     ]
   },
   {
-    "name": "Melancholic",
     "versionNo": "0.4",
     "changes": [
       "Added Devlogs page",
@@ -28,16 +36,14 @@
     ]
   },
   {
-    "name": "Melt",
     "versionNo": "0.3",
     "changes": [
       "Updated Footer and Header",
-      "Containerized website with Docker and Docker compose",
-      "Updated automation deploy with Github Actions"
+      "Containerized website with Docker and Docker Compose",
+      "Updated automated deployment with GitHub Actions"
     ]
   },
   {
-    "name": "DECORATOR",
     "versionNo": "0.2",
     "changes": [
       "Redesigned the website from scratch",
@@ -45,13 +51,12 @@
     ]
   },
   {
-    "name": "Packaged",
     "versionNo": "0.1",
     "changes": [
-      "Initial website with Astro",
-      "Migrate content from Go to Astro",
-      "Using darktheme and Grubox pallate",
-      "Update TailwindCSS and Homepage"
+      "Initialized website with Astro",
+      "Migrated content from Go to Astro",
+      "Used a dark theme and the Gruvbox palette",
+      "Updated Tailwind CSS and homepage"
     ]
   }
 ]
