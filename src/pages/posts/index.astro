@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import FullPageContentLayout from '../../layouts/FullPageContentLayout.astro';
 import MainContentLayout from '../../layouts/MainContenLayout.astro';
 
 // Get all file markdown files
@@ -9,16 +8,18 @@ const posts = Object.values(import.meta.glob('./*.md', { eager: true }));
 
 <BaseLayout>
   <MainContentLayout>
-    <h1 class="text-body text-2xl">My posts</h1>
-    <ul class="flex flex-col gap-7 p-2 mt-4">
-      {posts.map((post: any) => {
-        return (
-          <li>
-            <a class=`text-body text-xl underline` href={post.url}>{post.frontmatter.title}</a>
-            <p class="text-body text-sm">{post.frontmatter?.createdAt}</p>
-          </li>
-        )
-      })}
+    <h1 class="text-3xl font-bold mb-6">My posts</h1>
+    <ul class="flex flex-col gap-4">
+      {posts.map((post: any) => (
+        <li>
+          <a href={post.url} class="card bg-base-200 hover:bg-base-300 transition-colors">
+            <div class="card-body">
+              <h2 class="card-title">{post.frontmatter.title}</h2>
+              <p class="text-sm opacity-70">{post.frontmatter?.createdAt}</p>
+            </div>
+          </a>
+        </li>
+      ))}
     </ul>
   </MainContentLayout>
 </BaseLayout>
